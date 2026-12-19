@@ -1,7 +1,6 @@
 # 💰 Personal Expense Tracker
 
-A modern personal finance management application built with Python and Streamlit. It provides secure user authentication, expense tracking, monthly budgeting, interactive analytics, and downloadable expense reports.
-A beginner-friendly Python project to record, manage, and analyze daily expenses using Streamlit and SQLite.
+A Python-based Personal Expense Tracker built using Streamlit and Supabase PostgreSQL. This application helps users manage their daily expenses, monitor spending habits, set monthly budgets, and generate expense reports.
 
 ## 🚀 Features
 
@@ -17,10 +16,11 @@ A beginner-friendly Python project to record, manage, and analyze daily expenses
 
 - Python
 - Streamlit
-- SQLite
+- PostgreSQL
+- Supabase
 - Pandas
 - Plotly
-
+- Psycopg2
 ## 📁 Project Structure
 
 ```text
