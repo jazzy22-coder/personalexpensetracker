@@ -95,7 +95,7 @@ The application will open in your web browser.
 
 ## 🗄️ Database
 
-This project uses SQLite to store expense records locally. The database is created automatically when the application runs.
+This project uses Supabase PostgreSQL to store expense records locally. The database is created automatically when the application runs.
 
 ## 🎯 Purpose
 
