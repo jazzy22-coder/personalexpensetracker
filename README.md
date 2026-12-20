@@ -1,5 +1,7 @@
 # 💰 Personal Expense Tracker
+## 🌐 Live Demo
 
+[Click here to use Personal Expense Tracker](https://personalexpensetracker-vkpsfeupdr37nrw5nebri8.streamlit.app/)
 A Python-based Personal Expense Tracker built using Streamlit and Supabase PostgreSQL. This application helps users manage their daily expenses, monitor spending habits, set monthly budgets, and generate expense reports.
 
 ## 🚀 Features
