@@ -76,6 +76,22 @@ streamlit run app.py
 ```
 
 The application will open in your web browser.
+## 📸 Project Screenshots
+
+### Screenshot 1 – Dashboard
+![Dashboard](ss1.png)
+
+### Screenshot 2 – Expense Management
+![Expense Management](ss2.png)
+
+### Screenshot 3 – Expense Records
+![Monthly Budget](ss3.png)
+
+### Screenshot 4 – Monthly Budget
+![Expense Reports](ss4.png)
+
+### Screenshot 5 – Analytics and Reports
+![Analytics and Reports](ss5.png)
 
 ## 🗄️ Database
 
